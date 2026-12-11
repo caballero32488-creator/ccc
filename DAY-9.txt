@@ -1,0 +1,10 @@
+Source 3 MLA Citation Info
+World Economic Forum. The Future of Jobs Report 2025. World Economic Forum, 7 Jan. 2025, https://www.weforum.org/publications/the-future-of-jobs-report-2025/.
+Key Quote or Paraphrased Evidence (Secondary Lens):
+"However, this measure of skill instability has slowed compared to previous editions of the report" (World Economic Forum). Even with this relative moderation from 44% in 2023, employers expect 39% of workers' core skill sets to be disrupted or become obsolete between 2025 and 2030, while AI, big data, and cybersecurity lead the fastest-growing skill areas alongside 170 million projected new roles and 92 million displaced roles.
+
+
+Source 4 MLA Citation Info
+Tkachenko, Anton, Dmitrij Suskevic, and Benjamin Adolphi. "Deconstructing Obfuscation: A Four-Dimensional Framework for Evaluating Large Language Models Assembly Code Deobfuscation Capabilities." arXiv, 26 May 2025, https://arxiv.org/abs/2505.19887.
+Key Quote or Paraphrased Evidence (Secondary Lens):
+"We present the first comprehensive evaluation of commercial LLMs for assembly code deobfuscation, testing seven state-of-the-art models against four obfuscation scenarios: bogus control flow, instruction substitution, control flow flattening, and their combinations" (Tkachenko et al.). Evaluating models across reasoning depth, pattern recognition, noise filtering, and context integration reveals which protections resist automated AI reverse-engineering as technology evolves.

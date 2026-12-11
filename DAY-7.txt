@@ -1,0 +1,22 @@
+Day 7 Task : Credibility Evaluation Checklist
+Source Title & URL/Database
+
+Evalutation of Large Language Models on Code Obfuscation
+Website : DL.acm.org
+Author & Publisher Credentials: Adrian Swindle, Derrick Mcnealy, Riri Krish nan ramya
+Publication Date & Evidence : 20 February 2024
+Credible? : Yes
+
+
+Can LLMs obfuscate code? Analysis of large language models into assembly code Obfuscation
+Website : Arxiv.org 
+Author & Publisher Credentials :  Seyedrena Moheseni seye dali mohannad beepa lichoa yash sernena Gerald ketu
+Publication Date & Evidence 29, Jan 2025 Malware authors often employ code Obfuscation
+Credible? Yes
+
+
+Learning to obfuscate source ode facing LLM 
+Website : Open.review.net
+Author & Publisher Credentials : Anoymous authors
+Publication Date & Evidence 2025 
+Credible : Yes

@@ -1,0 +1,17 @@
+Day 2 Task: Topic Interest Inventory
+
+Select 3 topics from categories such as Social Media, AI, & Employment, Education Inequality, Gender in SPorts, Housing Insecuirty, Mental Health Access, Or Beauty Standards.
+
+Topic Category :
+   AI And Employment 
+Personal Connection / Observation - Reflect on how AI tools in your own field are changing job requirements
+Credible Sources Likely? - Yes
+
+Topic Selection Reflection: Which of these 3 topics interest you most, and why?
+
+ -- I Said
+  - AI and Employment because I work on coding and protecting codes daily and AI is getting so advance that people can "Vibe Code" that would took someone almost a week to code. "Vibe Coding" is when someone uses AI on everything. For Example I made a obfusator and someone gave the output to AI and it deobfuscated it
+  -- Obfuscate means Protect someone code
+  -- Deobfuscate means undo what someone protected 
+
+  

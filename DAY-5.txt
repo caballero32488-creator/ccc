@@ -1,0 +1,19 @@
+Focus your research questions
+
+Day 5 task: Research Question Development
+Draft 3 potential Research questions following the criteria below:
+Cannot be answered with simple "yes" or "no"
+identifies a specific issue and target population
+Support analysis through both critical lenses
+
+Draft Question 1: 
+How does corporate control over high-powered artificial intelligence models affect economic inequality and job security for independent software developers and technology companies?
+
+Draft Question 2:
+In what ways will the rapid advancement of large language models capable of automated code generation and deobfuscation transform software engineering and cybersecurity job requirements by 2030?
+
+Draft Question 3:
+How do wealth disparities in computing infrastructure shape who benefits from future artificial intelligence tools in the software development and code-protection industries?
+
+Final Approved Research Question: 
+How do corporate monopolies over advanced artificial intelligence tools—particularly large language models capable of generating, obfuscating, and deobfuscating code—reshape economic inequality and future job requirements for software developers and technology industries?

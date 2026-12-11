@@ -1,0 +1,16 @@
+Task 20: Peer Revision & Final Portfolio submission checklist
+Verify that all requirements are present in your final portfolio Submissions
+[x] Clear Research Questions
+[x] Feminist or Marxist Analysis (Marxist primary critical lens applied across Background, Body 1, Body 2, Body 5, and Conclusion)
+[x] Integrated Personal Reflection (Body Paragraph 5 connecting coding, obfuscation/deobfuscation, and local AI hardware limits to Dyer-Witheford et al.)
+[x] MLA Parenthetical Citations (Consistent MLA 9th edition parenthetical citations throughout)
+[x] 5 annotations 150-200w each (Completed in DAY-12.txt, DAY-13.txt, and DAY-14.txt)
+[x] Focused thesis Statement (Present at end of Introduction and restated in Conclusion)
+[x] Second additional Statement (Dual-lens rationale and research question stated clearly)
+[x] Second additional lens Analysis (Futuristic secondary critical lens applied in Body 3, Body 4, Body 5, and Conclusion)
+[x] Minimum 5 credible sources (Swindle et al., Mohseni et al., World Economic Forum, Tkachenko et al., Dyer-Witheford et al.)
+[x] Works cited page MLA grammar & mechanics edits (Alphabetized 5-source MLA 9th edition Works Cited page completed in FINAL.txt)
+
+
+Final student self Reflection: What was the most valuable insight you gained from applying two critical lenses to your knowledge?
+Applying both a Marxist lens and a futuristic lens revealed that technology does not evolve in a social vacuum; even technical practices like coding and code obfuscation are directly shaped by who owns computing power and what skills remain valuable in the coming decade. Looking only through a Marxist lens might suggest that corporate AI monopolies will simply replace every programmer, whereas adding a futuristic lens showed that 39% of core job skills are transforming toward deeper cybersecurity, architectural reasoning, and AI-resistant design. Combining my own experience building obfuscators and running local models with peer-reviewed research taught me that relying on surface-level "vibe coding" leaves developers vulnerable, while mastering low-level systems and understanding economic power structures prepares workers to adapt and protect their craft.

@@ -1,0 +1,30 @@
+Complete Source Collection
+
+Source 1
+Authors & Short Titles: Swindle, Adrian, et al., "Evaluation of Large Language Models on Code Obfuscation" (2024)
+Target Lens : Main Lens (Marxist)
+Planned Use : Background / Evidence
+
+Source 2
+Authors & Short Titles: Mohseni, Seyedreza, et al., "Can LLMs Obfuscate Code?" (2025)
+Target Lens : Main Lens (Marxist)
+Planned Use : Core Theory / Data
+
+Source 3
+Authors & Short Titles: World Economic Forum, The Future of Jobs Report 2025 (2025)
+Target Lens : Secondary Lens (Futuristic)
+Planned Use : Context / Contrast
+
+Source 4
+Authors & Short Titles: Tkachenko, Anton, Dmitrij Suskevic, and Benjamin Adolphi, "Deconstructing Obfuscation" (2025)
+Target Lens : Secondary Lens (Futuristic)
+Planned Use : Case Study Evidence
+
+Source 5
+Authors & Short Titles: Dyer-Witheford, Nick, Atle Mikkola Kjøsen, and James Steinhoff, Inhuman Power: Artificial Intelligence and the Future of Capitalism (2019)
+Target Lens : Synthesis (Marxist + Futuristic)
+Planned Use : Broader Impact
+
+
+Source Audit Reflection: Do your 5 sources offer distinct perspectives rather than simply repeating the same information?
+Yes, the five sources provide distinct, non-redundant perspectives across technical computer science, global labor economics, and critical political theory. Swindle et al. supply empirical evidence on how commercial LLMs analyze and bypass code obfuscation, while Mohseni et al. examine the opposite capability of using LLMs to generate assembly-level obfuscations. World Economic Forum offers global workforce forecasts for 2025–2030, illustrating macro-level skill instability and emerging job demands. Tkachenko et al. evaluate seven state-of-the-art commercial LLMs using a four-dimensional assembly deobfuscation framework that highlights future AI capabilities and limitations. Finally, Dyer-Witheford et al. ground the discussion in Marxist theory by conceptualizing AI as "AI-capital" that concentrates corporate power and threatens human cognitive labor. Together, these sources prevent repetition and build a balanced dual-lens argument.

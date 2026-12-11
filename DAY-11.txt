@@ -1,0 +1,22 @@
+Day 11 Task: Model Annotation Analysis & Source 1 Plan
+
+Model Annotation Entry: 
+Perez, Elena, Digital Capital and youth culture. Academic Press, 2022
+Perez investigates how algorithmic feed priorizes monetized content for adolescent viewers,  sharping social value around material comsumption. AS a peer reviewed publication by sociiology professor, this text present well supported qualitiatve research without commercial bias, This source directly support my marxist lens by showing how economic incentives influence tennage selfworth
+
+
+Source 1 Annotation Planning Notes.
+
+Summary (2-3 Sentences)
+
+Credibility evaluation 1-2 Sentences
+
+APplication to essay 1-2 Sentences
+
+Draft Planning Notes:
+Summary (2-3 Sentences): Swindle et al. investigate how effectively commercial large language models such as GPT-3.5 analyze obfuscated code and identify its underlying behavior. While LLMs easily bypass simple identifier-renaming obfuscations, their accuracy drops sharply to 20%–40% under layered transformations and misleading documentation.
+
+Credibility Evaluation (1-2 Sentences): Published in the peer-reviewed Proceedings of the AAAI Conference on Artificial Intelligence (2024) by university computer science researchers with an open-source replication package, this study is highly credible and methodologically transparent.
+
+Application to Essay (1-2 Sentences): This source supports my Marxist lens by demonstrating how proprietary LLMs controlled by wealthy technology corporations can effortlessly undo basic code protections built by independent developers, intensifying asymmetric power over intellectual property.
+

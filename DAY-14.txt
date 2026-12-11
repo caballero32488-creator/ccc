@@ -1,0 +1,17 @@
+Alphabetical Order by author last name, hanging indents, double spacing, 150-200 words per entry
+
+Day 14 Task: Annotation 5 & Final Bibliography Verification
+Annotation 5 Draft (Source 5) [150-200 Words]
+
+Dyer-Witheford, Nick, Atle Mikkola Kjøsen, and James Steinhoff. Inhuman Power: Artificial Intelligence and the Future of Capitalism. Pluto Press, 2019.
+
+Dyer-Witheford, Kjøsen, and Steinhoff examine artificial intelligence through a Marxist political-economy framework, arguing that AI is never a socially neutral tool but rather "AI-capital" engineered to accelerate profit accumulation and reduce labor costs. Unlike traditional industrial machines that replaced physical strength, modern machine learning automates cognitive labor—including coding, decision-making, and data analysis—expanding surplus populations across both blue-collar and white-collar sectors. The authors also critique optimistic theories of effortless post-work automation, warning that corporate monopolies over computational infrastructure could render human workers economically redundant unless technology is democratically governed. Written by three established media and political-economy scholars and published by the peer-reviewed academic press Pluto Press, this book offers rigorous theoretical grounding free from industry bias. This source synthesizes my Marxist and futuristic lenses by connecting present corporate compute monopolies to long-term labor transformation, illuminating why my own experiences building local AI models and code obfuscators reflect a broader struggle over who owns and benefits from automated intelligence.
+
+
+Annotated Bibliography Final Checklist:
+[x] 5 Complete Annotations Present
+[x] 150-200 Words per entry
+[x] Contains Summary, Eval & App
+[x] Alphabetized by Author Last name (Dyer-Witheford -> Mohseni -> Swindle -> Tkachenko -> World Economic Forum)
+[x] Hanging indents applied (formatted in final document)
+[x] Centered Title: Annotated Bibliography

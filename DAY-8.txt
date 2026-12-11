@@ -1,0 +1,10 @@
+Source 1 MLA Citation Info
+Swindle, Adrian, et al. "Evaluation of Large Language Models on Code Obfuscation." Proceedings of the AAAI Conference on Artificial Intelligence, vol. 38, no. 21, 2024, pp. 23664–23666, https://doi.org/10.1609/aaai.v38i21.30517.
+Key Quote or Paraphrase Evidence Main Lens:
+"Obfuscation intends to decrease interpretability of code and identification of code behavior" (Swindle et al. 23664). The study demonstrates that LLMs easily bypass simple identifier renaming, whereas layered obfuscations drop model identification accuracy to 20%–40%.
+
+
+Source 2 MLA Citation Info
+Mohseni, Seyedreza, et al. "Can LLMs Obfuscate Code? A Systematic Analysis of Large Language Models into Assembly Code Obfuscation." arXiv, 29 Jan. 2025, https://arxiv.org/abs/2412.16135.
+Key Quote or Paraphrase Evidence Main Lens:
+"Malware authors often employ code obfuscation to make their malware harder to detect" (Mohseni et al.). The authors show via the MetamorphASM benchmark that large-scale LLMs can automatically generate assembly code obfuscations including dead code insertion, register substitution, and control flow alterations.
